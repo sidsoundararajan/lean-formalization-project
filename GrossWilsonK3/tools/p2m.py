@@ -44,7 +44,7 @@ def token():
     return c["access_token"]
 
 
-def api(method, path, body=None):
+def api(method, path, body=None, _retried=False):
     data = None if body is None else json.dumps(body).encode()
     req = urllib.request.Request(
         BASE + path,
@@ -57,6 +57,9 @@ def api(method, path, body=None):
         raw = resp.read()
         return resp.status, (json.loads(raw) if raw else None)
     except urllib.error.HTTPError as e:
+        if e.code == 401 and not _retried:
+            _refresh(_load())  # token rejected before its stated expiry: refresh once and retry
+            return api(method, path, body, _retried=True)
         raw = e.read()
         try:
             return e.code, json.loads(raw)

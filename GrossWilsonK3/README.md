@@ -22,6 +22,12 @@ been proved. They have blind read-backs and are uploaded to Prove2Me as a draft 
 | `Theorems/Thm_GrossWilsonK3_lemma_4_1_{a,b}.lean` | Lemma 4.1 | `i∂∂̄`-lemma on `X_{U*}` near an `I₁` fibre, and its Hölder estimate |
 | `Theorems/Thm_GrossWilsonK3_lemma_3_1_{a,b,c,d}.lean` | Lemma 3.1(a)–(d) | Convergence, Bessel expansion, exponential decay and positivity of `V₀` |
 
+## Proofs
+
+| File | Proves | Status |
+|------|--------|--------|
+| `Solutions/Sol_lemma_3_1_a.lean` | Lemma 3.1(a): locally uniform convergence of `T_j` and harmonicity of `V₀` | Compiles locally against the pinned Mathlib with no `sorry` (axioms: `propext`, `Classical.choice`, `Quot.sound`). It will be submitted once the mission is published. The write-up is in `Sol_lemma_3_1_a.explanation.md`. |
+
 ## Encoding choices worth checking
 
 - **Complex structures.** A K3 surface is a compact, connected, simply connected smooth 4-manifold
