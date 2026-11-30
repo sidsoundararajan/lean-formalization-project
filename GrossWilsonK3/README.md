@@ -26,7 +26,8 @@ been proved. They have blind read-backs and are uploaded to Prove2Me as a draft 
 
 | File | Proves | Status |
 |------|--------|--------|
-| `Solutions/Sol_lemma_3_1_a.lean` | Lemma 3.1(a): locally uniform convergence of `T_j` and harmonicity of `V₀` | Compiles locally against the pinned Mathlib with no `sorry` (axioms: `propext`, `Classical.choice`, `Quot.sound`). It will be submitted once the mission is published. The write-up is in `Sol_lemma_3_1_a.explanation.md`. |
+| `Solutions/Sol_lemma_3_1_a.lean` | Lemma 3.1(a): locally uniform convergence of `T_j` and harmonicity of `V₀` | **Verified on Prove2Me** (accepted; theorem marked Proved). No `sorry`; axioms `propext`, `Classical.choice`, `Quot.sound`. The write-up is in `Sol_lemma_3_1_a.explanation.md`. |
+| `Solutions/Sol_lemma_3_1_b.lean` | Lemma 3.1(b): the Fourier–Bessel expansion of `V₀` | **Verified on Prove2Me** (accepted; theorem marked Proved). No `sorry`, same three axioms. Self-contained: it includes the 3.1(a) proof and a contour-integral proof that `∫₀^∞ cos(x sinh t) dt = K₀(x)`. The write-up is in `Sol_lemma_3_1_b.explanation.md`. |
 
 ## Encoding choices worth checking
 
