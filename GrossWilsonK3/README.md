@@ -29,6 +29,7 @@ been proved. They have blind read-backs and are uploaded to Prove2Me as a draft 
 | `Solutions/Sol_lemma_3_1_a.lean` | Lemma 3.1(a): locally uniform convergence of `T_j` and harmonicity of `V₀` | **Verified on Prove2Me** (accepted; theorem marked Proved). No `sorry`; axioms `propext`, `Classical.choice`, `Quot.sound`. The write-up is in `Sol_lemma_3_1_a.explanation.md`. |
 | `Solutions/Sol_lemma_3_1_b.lean` | Lemma 3.1(b): the Fourier–Bessel expansion of `V₀` | **Verified on Prove2Me** (accepted; theorem marked Proved). No `sorry`, same three axioms. Self-contained: it includes the 3.1(a) proof and a contour-integral proof that `∫₀^∞ cos(x sinh t) dt = K₀(x)`. The write-up is in `Sol_lemma_3_1_b.explanation.md`. |
 | `Solutions/Sol_lemma_3_1_c.lean` | Lemma 3.1(c): exponential decay of `V₀ + (1/4πε) log|y|²` | **Verified on Prove2Me** (accepted; theorem marked Proved). It imports the verified 3.1(b) theorem from the platform. The write-up is in `Sol_lemma_3_1_c.explanation.md`. |
+| `Solutions/Sol_lemma_3_1_d.lean` | Lemma 3.1(d): positivity of `V₀ + f/ε` for small `ε` | **Verified on Prove2Me** (accepted; theorem marked Proved). It imports the verified 3.1(a) and 3.1(b) theorems from the platform. The write-up is in `Sol_lemma_3_1_d.explanation.md`. |
 
 ## Encoding choices worth checking
 
